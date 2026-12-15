@@ -1,0 +1,42 @@
+{
+  "brand_name": "",
+  "tagline": "Custom T-shirts · Stickers · Documents",
+  "whatsapp": "",
+  "instagram": "",
+  "location": "",
+  "currency": "₦",
+  "colors": {
+    "green": "#2bff88",
+    "purple": "#b04bff",
+    "red": "#e3112b",
+    "ink": "#0b0b0d"
+  },
+  "sections": [
+    {
+      "title": "T-Shirts & Merch",
+      "items": [
+        { "name": "Custom tee — white / light", "note": "your design or ours", "price": "" },
+        { "name": "Custom tee — black / dark", "note": "full colour on dark fabric", "price": "" },
+        { "name": "Birthday / event shirts", "note": "names, photos, dates", "price": "" },
+        { "name": "Stickers & labels", "note": "per A4 sheet", "price": "" }
+      ]
+    },
+    {
+      "title": "Documents",
+      "items": [
+        { "name": "Printing — black & white", "note": "per page", "price": "" },
+        { "name": "Printing — colour", "note": "per page", "price": "" },
+        { "name": "Photocopy", "note": "per page", "price": "" },
+        { "name": "Scanning", "note": "per page, sent to WhatsApp/email", "price": "" },
+        { "name": "Photo prints", "note": "glossy", "price": "" }
+      ]
+    },
+    {
+      "title": "Design",
+      "items": [
+        { "name": "Shirt / sticker design", "note": "made from your idea", "price": "" },
+        { "name": "Logo & flyer", "note": "for your business", "price": "" }
+      ]
+    }
+  ]
+}
